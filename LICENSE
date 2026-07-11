@@ -1,0 +1,19 @@
+Community Research Fork Notice
+================================
+
+Claude Code Moded by Didula Rashmika
+
+This repository contains:
+1) A reconstructed, buildable research fork of Claude Code source that became
+   publicly available through an npm source map exposure (community snapshot).
+2) Additional free multi-provider / multi-agent tooling and branding authored
+   for community use.
+
+The original Claude Code source is the property of Anthropic PBC.
+This project is NOT affiliated with, endorsed by, or sponsored by Anthropic.
+
+USE AT YOUR OWN RISK. Provided as-is, without warranty of any kind.
+
+Extensions, scripts, branding, and documentation added in this fork are
+offered for educational and research purposes by Didula Rashmika /
+Innovation Sri Lanka community contributors.

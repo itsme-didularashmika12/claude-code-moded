@@ -1,0 +1,26 @@
+
+!.env.example
+!config/*.env.example
+# Build artifacts
+# Local IDE / caches
+# Secrets / local env (never commit)
+*.key
+*.log
+*.pem
+.DS_Store
+.arena.env
+.cache/
+.env
+.env.*
+.idea/
+.secrets/
+.vscode/
+cli
+cli-dev
+config/*.env
+config/arena.env
+config/free-models.env
+config/unlimited.env
+dist/
+node_modules/
+openclaw/

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Claude Code Moded by Didula Rashmika">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="45%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1a1030"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f5d76e"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#a67c00"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <circle cx="980" cy="40" r="120" fill="#7c3aed" opacity="0.18"/>
+  <circle cx="160" cy="280" r="140" fill="#d4af37" opacity="0.10"/>
+
+  <!-- left accent bar -->
+  <rect x="0" y="0" width="14" height="320" fill="url(#gold)"/>
+
+  <!-- logo mark -->
+  <g transform="translate(70,70)" filter="url(#glow)">
+    <rect x="0" y="0" width="90" height="90" rx="22" fill="url(#violet)"/>
+    <path d="M28 52 L45 28 L62 52 L45 44 Z" fill="#fff" opacity="0.95"/>
+    <circle cx="45" cy="58" r="8" fill="#d4af37"/>
+  </g>
+
+  <text x="190" y="115" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="48" font-weight="750" fill="#f8fafc">
+    Claude Code Moded
+  </text>
+  <text x="190" y="160" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="url(#gold)">
+    by Didula Rashmika
+  </text>
+  <text x="190" y="210" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#cbd5e1">
+    Free multi-provider multi-agent coding platform
+  </text>
+  <text x="190" y="250" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#94a3b8">
+    OpenRouter · Arena · Groq · Gemini · Ollama · 18 providers · 48+ free models
+  </text>
+
+  <!-- pills -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">
+    <rect x="820" y="230" width="110" height="34" rx="17" fill="#22c55e"/>
+    <text x="875" y="252" text-anchor="middle" fill="#052e16">MULTI-AGENT</text>
+    <rect x="945" y="230" width="90" height="34" rx="17" fill="#d4af37"/>
+    <text x="990" y="252" text-anchor="middle" fill="#1a1200">FREE</text>
+    <rect x="1050" y="230" width="100" height="34" rx="17" fill="#7c3aed"/>
+    <text x="1100" y="252" text-anchor="middle" fill="#fff">UNLIMITED*</text>
+  </g>
+</svg>
